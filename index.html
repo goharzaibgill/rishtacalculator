@@ -1,0 +1,1535 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rishta Calculator — Pakistan's Most Honest Rishta Aunty</title>
+<meta name="description" content="Funny rishta compatibility calculator. Pure Pakistani aunty roast style — desi tameez ke saath.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%236b1e2e'/%3E%3Ccircle cx='50' cy='50' r='48' fill='none' stroke='%23d4a843' stroke-width='3'/%3E%3Cg transform='translate(50,53)'%3E%3Cpath d='M-14,-4 C-14,-13 -6,-14 -1,-7 C4,-14 12,-13 12,-4 C12,5 -1,13 -1,13 C-1,13 -14,5 -14,-4 Z' fill='%23d4a843' opacity='0.85' transform='translate(-5,0)'/%3E%3Cpath d='M-12,-4 C-12,-13 -4,-14 1,-7 C6,-14 14,-13 14,-4 C14,5 1,13 1,13 C1,13 -12,5 -12,-4 Z' fill='%23f0d896' transform='translate(5,0)'/%3E%3C/g%3E%3Cg transform='translate(50,30)'%3E%3Cpath d='M-7,4 L-5,-3 L-2,1 L0,-5 L2,1 L5,-3 L7,4 Z' fill='%23d4a843'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%236b1e2e'/%3E%3Ccircle cx='50' cy='50' r='48' fill='none' stroke='%23d4a843' stroke-width='3'/%3E%3Cg transform='translate(50,53)'%3E%3Cpath d='M-14,-4 C-14,-13 -6,-14 -1,-7 C4,-14 12,-13 12,-4 C12,5 -1,13 -1,13 C-1,13 -14,5 -14,-4 Z' fill='%23d4a843' opacity='0.85' transform='translate(-5,0)'/%3E%3Cpath d='M-12,-4 C-12,-13 -4,-14 1,-7 C6,-14 14,-13 14,-4 C14,5 1,13 1,13 C1,13 -12,5 -12,-4 Z' fill='%23f0d896' transform='translate(5,0)'/%3E%3C/g%3E%3Cg transform='translate(50,30)'%3E%3Cpath d='M-7,4 L-5,-3 L-2,1 L0,-5 L2,1 L5,-3 L7,4 Z' fill='%23d4a843'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Amiri:wght@700&display=swap" rel="stylesheet">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+:root { --maroon: #6b1e2e; --maroon-dark: #4a1420; --gold: #d4a843; --gold-light: #f0d896; --cream: #fdf6e8; --green: #1f5c3f; }
+body { font-family: 'Poppins', sans-serif; background: linear-gradient(160deg, #fdf6e8 0%, #f5e6c8 100%); min-height: 100vh; color: #2c2c2c; overflow-x: hidden; -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; }
+.pattern-bg { position: fixed; inset: 0; opacity: 0.04; pointer-events: none; background-image: radial-gradient(circle, var(--maroon) 2px, transparent 2px); background-size: 40px 40px; z-index: 0; }
+.container { max-width: 720px; margin: 0 auto; padding: 0 1.25rem; position: relative; z-index: 1; }
+.top-nav { background: linear-gradient(135deg, var(--maroon-dark), #2d0e17); padding: 0; position: sticky; top: 0; z-index: 1000; box-shadow: 0 4px 20px rgba(0,0,0,0.3); }
+.top-nav .container { display: flex; gap: 0; align-items: stretch; }
+.nav-logo { display: flex; align-items: center; justify-content: center; padding: 8px 12px; flex-shrink: 0; cursor: pointer; }
+.nav-logo svg { height: 38px; width: auto; }
+.nav-logo:hover { background: rgba(255,255,255,0.05); }
+.nav-btn { flex: 1; padding: 18px 24px; background: transparent; border: none; color: rgba(255,255,255,0.65); font-family: 'Poppins', sans-serif; font-size: 15px; font-weight: 700; cursor: pointer; white-space: nowrap; transition: all 0.2s; border-bottom: 4px solid transparent; letter-spacing: 0.4px; min-height: 56px; }
+.nav-btn:hover { color: rgba(255,255,255,0.9); background: rgba(255,255,255,0.05); }
+.nav-btn.active { color: var(--gold-light); border-bottom-color: var(--gold); background: rgba(212,168,67,0.08); }
+header { background: linear-gradient(135deg, var(--maroon), var(--maroon-dark)); padding: 2.5rem 0 3.5rem; position: relative; overflow: hidden; }
+header::before { content: ''; position: absolute; top: -50%; left: -10%; width: 300px; height: 300px; background: radial-gradient(circle, rgba(212,168,67,0.15), transparent 70%); border-radius: 50%; }
+header::after { content: ''; position: absolute; bottom: -80px; right: -50px; width: 250px; height: 250px; background: radial-gradient(circle, rgba(212,168,67,0.12), transparent 70%); border-radius: 50%; }
+.badge-top { display: inline-flex; align-items: center; gap: 6px; background: rgba(212,168,67,0.2); border: 1px solid var(--gold); color: var(--gold-light); font-size: 12px; font-weight: 600; padding: 6px 14px; border-radius: 50px; margin-bottom: 1rem; letter-spacing: 0.5px; }
+h1 { color: white; font-size: 2.1rem; font-weight: 800; margin-bottom: 0.5rem; position: relative; z-index: 1; }
+h1 span { color: var(--gold-light); }
+.subtitle { color: rgba(255,255,255,0.85); font-size: 15px; position: relative; z-index: 1; max-width: 480px; }
+.sound-toggle { position: fixed; top: 70px; right: 16px; z-index: 1100; background: var(--maroon); border: 2px solid var(--gold); border-radius: 50%; width: 42px; height: 42px; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 4px 12px rgba(0,0,0,0.3); transition: transform 0.2s, background 0.2s; }
+.sound-toggle:hover { transform: scale(1.1); background: var(--maroon-dark); }
+.sound-toggle svg { width: 20px; height: 20px; }
+.main-card { background: white; border-radius: 24px; margin-top: -2.5rem; position: relative; z-index: 2; box-shadow: 0 20px 60px rgba(107,30,46,0.18); overflow: hidden; }
+.card-inner { padding: 2rem 1.75rem; }
+.section-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: var(--maroon); margin-bottom: 1rem; display: flex; align-items: center; gap: 8px; }
+.section-label::before { content: ''; width: 4px; height: 16px; background: var(--gold); border-radius: 2px; }
+.form-grid { display: grid; gap: 1rem; margin-bottom: 1.5rem; }
+.field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.field label { display: block; font-size: 12px; font-weight: 600; color: #6b6b6b; margin-bottom: 6px; }
+input[type="text"], input[type="number"], select { width: 100%; padding: 14px 16px; border: 2px solid #f0e6d2; border-radius: 12px; font-size: 16px; font-family: 'Poppins', sans-serif; background: #fdfbf6; color: #2c2c2c; outline: none; transition: all 0.2s; min-height: 48px; }
+input:focus, select:focus { border-color: var(--gold); background: white; box-shadow: 0 0 0 4px rgba(212,168,67,0.12); }
+select { cursor: pointer; appearance: none; background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="%236b6b6b" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>'); background-repeat: no-repeat; background-position: right 14px center; padding-right: 40px; }
+.calc-btn { width: 100%; padding: 16px; background: linear-gradient(135deg, var(--maroon), var(--maroon-dark)); color: white; border: none; border-radius: 14px; font-size: 16px; font-weight: 700; cursor: pointer; letter-spacing: 0.3px; transition: transform 0.15s, box-shadow 0.2s; box-shadow: 0 8px 20px rgba(107,30,46,0.3); }
+.calc-btn:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(107,30,46,0.4); }
+.calc-btn:active { transform: scale(0.98); }
+.surprise-btn { width: 100%; padding: 14px; background: linear-gradient(135deg, var(--gold), #b8862f); color: var(--maroon-dark); border: none; border-radius: 14px; font-size: 15px; font-weight: 700; cursor: pointer; margin-top: 10px; transition: transform 0.15s, box-shadow 0.2s; box-shadow: 0 6px 16px rgba(212,168,67,0.35); }
+.surprise-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(212,168,67,0.45); }
+.surprise-btn:active { transform: scale(0.98); }
+.page-section { display: none; }
+.page-section.active { display: block; }
+.result-section { display: none; margin-top: 2rem; animation: slideUp 0.5s ease; }
+.result-section.show { display: block; }
+@keyframes slideUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+.gauge-wrap { text-align: center; margin-bottom: 1.5rem; position: relative; }
+.gauge-svg { width: 240px; height: 140px; }
+.gauge-score { font-size: 2.6rem; font-weight: 800; color: var(--maroon); margin-top: -30px; position: relative; }
+.gauge-label { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; padding: 5px 16px; border-radius: 50px; display: inline-block; margin-top: 4px; }
+.gauge-label.rejected { background: #fce4e4; color: #b91c1c; }
+.gauge-label.borderline { background: #fef3cd; color: #92600c; }
+.gauge-label.approved { background: #d4f4dd; color: #166534; }
+.gauge-label.golden { background: linear-gradient(135deg, var(--gold-light), var(--gold)); color: var(--maroon-dark); }
+.biodata-card { background: linear-gradient(135deg, #fdf6e8, #f7ead0); border: 3px solid var(--gold); border-radius: 16px; padding: 1.5rem; margin: 1.5rem 0; position: relative; }
+.biodata-card::before { content: '✦ RISHTA BIODATA ✦'; position: absolute; top: -12px; left: 50%; transform: translateX(-50%); background: var(--maroon); color: var(--gold-light); font-size: 10px; font-weight: 700; letter-spacing: 1.5px; padding: 4px 16px; border-radius: 50px; }
+.biodata-row { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px dashed rgba(107,30,46,0.15); font-size: 14px; }
+.biodata-row:last-child { border-bottom: none; }
+.biodata-row .label { color: #6b6b6b; font-weight: 500; }
+.biodata-row .value { color: var(--maroon); font-weight: 700; }
+.roast-box { background: #fff8e8; border-left: 4px solid var(--gold); border-radius: 0 12px 12px 0; padding: 1.1rem 1.25rem; margin-bottom: 1rem; font-size: 14.5px; line-height: 1.7; color: #3d2c1a; }
+.roast-box.secondary { background: #f3e9f7; border-left-color: #8b5a9f; }
+.city-note { background: #e8f2ee; border-left: 4px solid var(--green); border-radius: 0 12px 12px 0; padding: 1rem 1.25rem; margin-bottom: 1.5rem; font-size: 14px; line-height: 1.6; color: #1a3a2a; }
+.action-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
+.action-btn { padding: 13px; border-radius: 12px; font-size: 13px; font-weight: 600; cursor: pointer; border: none; display: flex; align-items: center; justify-content: center; gap: 6px; transition: opacity 0.2s, transform 0.15s; }
+.action-btn:active { transform: scale(0.97); }
+.action-btn.whatsapp { background: #25D366; color: white; }
+.action-btn.again { background: #f0e6d2; color: var(--maroon); }
+.action-btn.dl-img { background: linear-gradient(135deg, var(--maroon), var(--maroon-dark)); color: white; }
+.action-btn:hover { opacity: 0.9; }
+.again-full { width: 100%; margin-top: 10px; padding: 13px; background: transparent; border: 2px solid #f0e6d2; border-radius: 12px; color: #6b6b6b; font-size: 14px; font-weight: 600; cursor: pointer; }
+.again-full:hover { border-color: var(--gold); color: var(--maroon); }
+footer { text-align: center; padding: 2rem 1rem calc(1rem + env(safe-area-inset-bottom, 0px)); font-size: 12px; color: #a89a7d; }
+footer a { color: var(--maroon); text-decoration: none; font-weight: 600; }
+.disclaimer { font-size: 11px; color: #b3a486; text-align: center; margin-top: 1rem; font-style: italic; }
+.astro-box { background: linear-gradient(135deg, #2d1b3d, #1a1028); border-radius: 16px; padding: 1.25rem; margin: 1.5rem 0; color: #e8d9f5; position: relative; overflow: hidden; }
+.astro-box::before { content: '✦ ✧ ✦'; position: absolute; top: 8px; right: 12px; color: rgba(232,217,245,0.3); font-size: 12px; letter-spacing: 4px; }
+.astro-title { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: #c9a8e8; margin-bottom: 8px; }
+.astro-text { font-size: 14px; line-height: 1.7; color: #e8d9f5; }
+.astro-stars { display: flex; gap: 4px; margin-top: 10px; }
+.astro-stars span { color: #4a3a5a; font-size: 18px; }
+.astro-stars span.filled { color: #d4a843; }
+.mode-toggle { display: flex; background: #f0e6d2; border-radius: 50px; padding: 4px; margin-bottom: 1.5rem; gap: 4px; }
+.mode-btn { flex: 1; padding: 10px; border: none; background: transparent; border-radius: 50px; font-size: 13px; font-weight: 600; color: #6b6b6b; cursor: pointer; transition: all 0.2s; }
+.mode-btn.active { background: var(--maroon); color: white; }
+.compare-grid { display: grid; grid-template-columns: 1fr auto 1fr; gap: 12px; align-items: start; margin-bottom: 1.5rem; }
+.compare-vs { display: flex; align-items: center; justify-content: center; font-weight: 800; color: var(--gold); font-size: 16px; padding-top: 40px; }
+.compare-col { background: #fdfbf6; border: 2px solid #f0e6d2; border-radius: 14px; padding: 1rem; }
+.compare-col h4 { font-size: 12px; color: var(--maroon); margin-bottom: 10px; text-transform: uppercase; letter-spacing: 0.5px; }
+.vs-result { text-align: center; margin-top: 1.5rem; }
+.vs-winner { background: linear-gradient(135deg, var(--gold-light), var(--gold)); color: var(--maroon-dark); font-weight: 700; font-size: 16px; padding: 12px 20px; border-radius: 14px; margin-bottom: 1rem; }
+.vs-bars { display: grid; gap: 10px; margin-top: 1rem; }
+.vs-bar-row { display: flex; align-items: center; gap: 10px; }
+.vs-bar-name { font-size: 12px; font-weight: 600; width: 70px; color: #6b6b6b; }
+.vs-bar-track { flex: 1; height: 10px; background: #f0e6d2; border-radius: 5px; overflow: hidden; }
+.vs-bar-fill { height: 100%; border-radius: 5px; transition: width 1s ease; }
+.vs-bar-fill.a { background: linear-gradient(90deg, #d4a843, #b8862f); }
+.vs-bar-fill.b { background: linear-gradient(90deg, #6b1e2e, #4a1420); }
+.vs-bar-pct { font-size: 12px; font-weight: 700; color: var(--maroon); width: 36px; text-align: right; }
+.quiz-card { background: white; border-radius: 24px; margin-top: -2.5rem; position: relative; z-index: 2; box-shadow: 0 20px 60px rgba(107,30,46,0.18); overflow: hidden; }
+.quiz-card .card-inner { padding: 2rem 1.75rem; }
+.quiz-progress { display: flex; gap: 6px; margin-bottom: 1.5rem; }
+.quiz-dot { flex: 1; height: 6px; border-radius: 3px; background: #f0e6d2; transition: background 0.3s; }
+.quiz-dot.done { background: var(--gold); }
+.quiz-dot.current { background: var(--maroon); }
+.quiz-q { font-size: 17px; font-weight: 700; color: var(--maroon); margin-bottom: 1.25rem; line-height: 1.5; }
+.quiz-opts { display: grid; gap: 10px; margin-bottom: 1rem; }
+.quiz-opt { padding: 14px 16px; border: 2px solid #f0e6d2; border-radius: 12px; background: #fdfbf6; font-size: 14px; font-weight: 500; color: #2c2c2c; cursor: pointer; text-align: left; transition: all 0.2s; font-family: 'Poppins', sans-serif; }
+.quiz-opt:hover { border-color: var(--gold); background: #fff8e8; }
+.quiz-opt.selected { border-color: var(--maroon); background: #fdf0f3; color: var(--maroon); font-weight: 700; }
+.quiz-next { width: 100%; padding: 14px; background: linear-gradient(135deg, var(--maroon), var(--maroon-dark)); color: white; border: none; border-radius: 14px; font-size: 15px; font-weight: 700; cursor: pointer; transition: transform 0.15s; font-family: 'Poppins', sans-serif; }
+.quiz-next:hover { transform: translateY(-2px); }
+.quiz-next:disabled { opacity: 0.4; cursor: not-allowed; transform: none; }
+.quiz-back { width: 100%; padding: 12px; background: transparent; border: 2px solid #f0e6d2; border-radius: 12px; color: #6b6b6b; font-size: 14px; font-weight: 600; cursor: pointer; margin-top: 8px; font-family: 'Poppins', sans-serif; }
+.quiz-result { text-align: center; animation: slideUp 0.5s ease; }
+.quiz-badge { display: inline-block; background: linear-gradient(135deg, var(--gold-light), var(--gold)); border: 3px solid var(--maroon); border-radius: 20px; padding: 2rem 1.5rem; margin: 1rem 0 1.5rem; max-width: 320px; width: 100%; position: relative; }
+.quiz-badge-icon { font-size: 3rem; margin-bottom: 0.5rem; }
+.quiz-badge-title { font-size: 18px; font-weight: 800; color: var(--maroon); margin-bottom: 0.5rem; }
+.quiz-badge-desc { font-size: 13px; color: #4a3520; line-height: 1.6; }
+.quiz-badge-name { font-size: 12px; color: var(--maroon); font-weight: 600; margin-top: 10px; padding-top: 10px; border-top: 1px dashed rgba(107,30,46,0.2); }
+.quiz-actions { display: grid; gap: 10px; margin-top: 1rem; }
+.quiz-share-btn { padding: 13px; border-radius: 12px; font-size: 14px; font-weight: 600; cursor: pointer; border: none; display: flex; align-items: center; justify-content: center; gap: 6px; font-family: 'Poppins', sans-serif; }
+.quiz-share-btn.whatsapp { background: #25D366; color: white; }
+.quiz-share-btn.again { background: #f0e6d2; color: var(--maroon); }
+.hof-card { background: white; border-radius: 24px; margin-top: -2.5rem; position: relative; z-index: 2; box-shadow: 0 20px 60px rgba(107,30,46,0.18); overflow: hidden; }
+.hof-card .card-inner { padding: 2rem 1.75rem; }
+.hof-list { list-style: none; }
+.hof-item { display: flex; align-items: center; gap: 12px; padding: 14px 12px; border-bottom: 1px solid #f0e6d2; transition: background 0.2s; }
+.hof-item:last-child { border-bottom: none; }
+.hof-item:hover { background: #fdfbf6; border-radius: 12px; }
+.hof-rank { width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 800; flex-shrink: 0; background: #f0e6d2; color: #6b6b6b; }
+.hof-rank.crown { background: linear-gradient(135deg, #ffd700, #ffaa00); color: #5a3e00; font-size: 18px; }
+.hof-rank.gold { background: linear-gradient(135deg, #ffd700, #d4a843); color: #5a3e00; }
+.hof-rank.silver { background: linear-gradient(135deg, #c0c0c0, #a0a0a0); color: #333; }
+.hof-rank.bronze { background: linear-gradient(135deg, #cd7f32, #a0622e); color: #fff; }
+.hof-info { flex: 1; min-width: 0; }
+.hof-name { font-size: 14px; font-weight: 700; color: var(--maroon); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.hof-meta { font-size: 11px; color: #999; margin-top: 2px; }
+.hof-score { font-size: 20px; font-weight: 800; color: var(--maroon); flex-shrink: 0; }
+.hof-empty { text-align: center; padding: 3rem 1rem; color: #b3a486; }
+.hof-empty-icon { font-size: 3rem; margin-bottom: 0.75rem; }
+.hof-empty-text { font-size: 14px; }
+.hof-clear-btn { margin-top: 1.5rem; padding: 12px; background: transparent; border: 2px solid #f0e6d2; border-radius: 12px; color: #b3a486; font-size: 13px; font-weight: 600; cursor: pointer; font-family: 'Poppins', sans-serif; width: 100%; }
+.hof-clear-btn:hover { border-color: #e74c3c; color: #e74c3c; }
+#exportCanvas { display: none; }
+
+/* ===== RESPONSIVE: Tablets & small desktops (768px+) ===== */
+@media (max-width: 768px) {
+  .container { padding: 0 1rem; }
+  header { padding: 2rem 0 2.5rem; }
+  h1 { font-size: 1.8rem; }
+  .subtitle { font-size: 14px; }
+  .card-inner { padding: 1.5rem 1.25rem; }
+  .quiz-card .card-inner { padding: 1.5rem 1.25rem; }
+  .hof-card .card-inner { padding: 1.5rem 1.25rem; }
+  .nav-logo svg { height: 32px; }
+  .sound-toggle { top: 64px; right: 12px; width: 38px; height: 38px; }
+}
+
+/* ===== RESPONSIVE: Large phones (414px) ===== */
+@media (max-width: 480px) {
+  .container { padding: 0 14px; }
+  header { padding: 1.5rem 0 2rem; }
+  h1 { font-size: 1.55rem; line-height: 1.2; }
+  h1 span { display: inline; }
+  .badge-top { font-size: 10px; padding: 5px 10px; }
+  .subtitle { font-size: 13px; line-height: 1.5; }
+  .main-card { border-radius: 20px; margin-top: -1.5rem; }
+  .quiz-card, .hof-card { border-radius: 20px; margin-top: -1.5rem; }
+  .card-inner { padding: 1.25rem 1rem; }
+  .quiz-card .card-inner { padding: 1.25rem 1rem; }
+  .hof-card .card-inner { padding: 1.25rem 1rem; }
+  .field-row { grid-template-columns: 1fr; }
+  .gauge-svg { width: 200px; height: 120px; }
+  .gauge-score { font-size: 2.2rem; margin-top: -25px; }
+  .gauge-label { font-size: 11px; padding: 4px 12px; }
+  .compare-grid { grid-template-columns: 1fr; gap: 8px; }
+  .compare-vs { padding-top: 0; padding: 10px 0; font-size: 18px; order: 0; }
+  .compare-col { order: 0; }
+  .biodata-card { padding: 1.25rem 1rem; margin: 1.25rem 0; }
+  .biodata-card::before { font-size: 9px; padding: 3px 12px; }
+  .biodata-row { font-size: 13px; padding: 6px 0; }
+  .roast-box { padding: 1rem; font-size: 13.5px; }
+  .roast-box.secondary { padding: 1rem; }
+  .city-note { padding: 0.85rem 1rem; font-size: 13px; }
+  .astro-box { padding: 1rem; margin: 1.25rem 0; }
+  .astro-text { font-size: 13px; }
+  .action-row { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .action-btn { padding: 12px 10px; font-size: 12px; min-height: 44px; }
+  .action-btn svg { width: 14px; height: 14px; }
+  .calc-btn { padding: 14px; font-size: 15px; min-height: 50px; }
+  .surprise-btn { padding: 12px; font-size: 14px; min-height: 48px; }
+  .mode-toggle { padding: 3px; gap: 3px; }
+  .mode-btn { padding: 10px 8px; font-size: 12px; min-height: 42px; }
+  .nav-btn { padding: 14px 12px; font-size: 12.5px; min-height: 48px; letter-spacing: 0.2px; }
+  .nav-logo { padding: 8px; }
+  .nav-logo svg { height: 28px; }
+  .quiz-q { font-size: 15px; }
+  .quiz-opt { padding: 12px 14px; font-size: 13px; min-height: 44px; }
+  .quiz-next { padding: 13px; font-size: 14px; min-height: 48px; }
+  .quiz-back { padding: 11px; font-size: 13px; min-height: 44px; }
+  .quiz-badge { padding: 1.5rem 1rem; max-width: 280px; }
+  .quiz-badge-icon { font-size: 2.5rem; }
+  .quiz-badge-title { font-size: 16px; }
+  .quiz-badge-desc { font-size: 12px; }
+  .vs-winner { font-size: 14px; padding: 10px 16px; }
+  .vs-bar-name { font-size: 11px; width: 60px; }
+  .vs-bar-pct { font-size: 11px; width: 32px; }
+  .hof-item { padding: 12px 8px; gap: 10px; }
+  .hof-rank { width: 32px; height: 32px; font-size: 13px; }
+  .hof-rank.crown { font-size: 16px; }
+  .hof-name { font-size: 13px; }
+  .hof-score { font-size: 18px; }
+  .hof-clear-btn { padding: 10px; font-size: 12px; }
+  .sound-toggle { top: 58px; right: 10px; width: 36px; height: 36px; }
+  .sound-toggle svg { width: 18px; height: 18px; }
+  .again-full { padding: 11px; font-size: 13px; min-height: 44px; }
+}
+
+/* ===== RESPONSIVE: Small phones (375px — iPhone SE) ===== */
+@media (max-width: 380px) {
+  .container { padding: 0 12px; }
+  header { padding: 1.25rem 0 1.75rem; }
+  h1 { font-size: 1.4rem; }
+  .badge-top { font-size: 9px; padding: 4px 8px; margin-bottom: 0.75rem; }
+  .subtitle { font-size: 12px; }
+  .main-card { border-radius: 18px; margin-top: -1.25rem; }
+  .quiz-card, .hof-card { border-radius: 18px; margin-top: -1.25rem; }
+  .card-inner { padding: 1rem 0.85rem; }
+  .quiz-card .card-inner { padding: 1rem 0.85rem; }
+  .hof-card .card-inner { padding: 1rem 0.85rem; }
+  .gauge-svg { width: 170px; height: 105px; }
+  .gauge-score { font-size: 2rem; margin-top: -22px; }
+  .gauge-label { font-size: 10px; padding: 3px 10px; letter-spacing: 0.5px; }
+  .biodata-card { padding: 1rem 0.85rem; margin: 1rem 0; }
+  .biodata-row { font-size: 12px; }
+  .roast-box { padding: 0.85rem; font-size: 12.5px; }
+  .roast-box.secondary { padding: 0.85rem; }
+  .city-note { padding: 0.75rem 0.85rem; font-size: 12px; }
+  .astro-box { padding: 0.85rem; margin: 1rem 0; }
+  .astro-text { font-size: 12px; }
+  .astro-title { font-size: 10px; }
+  .action-row { gap: 6px; }
+  .action-btn { padding: 10px 8px; font-size: 11px; gap: 4px; min-height: 42px; }
+  .calc-btn { padding: 12px; font-size: 14px; min-height: 46px; }
+  .surprise-btn { padding: 11px; font-size: 13px; min-height: 44px; }
+  .mode-btn { padding: 9px 6px; font-size: 11px; min-height: 40px; }
+  .nav-btn { padding: 12px 10px; font-size: 11.5px; min-height: 44px; }
+  .nav-logo svg { height: 24px; }
+  .quiz-q { font-size: 14px; }
+  .quiz-opt { padding: 11px 12px; font-size: 12px; min-height: 42px; }
+  .quiz-next { font-size: 13px; }
+  .quiz-badge { max-width: 260px; padding: 1.25rem 0.85rem; }
+  .quiz-badge-title { font-size: 15px; }
+  .quiz-badge-desc { font-size: 11px; }
+  .vs-winner { font-size: 13px; padding: 10px 14px; }
+  .vs-bar-name { font-size: 10px; width: 50px; }
+  .vs-bar-pct { font-size: 10px; width: 28px; }
+  .hof-name { font-size: 12px; }
+  .hof-score { font-size: 16px; }
+  .hof-rank { width: 28px; height: 28px; font-size: 11px; }
+  .hof-rank.crown { font-size: 14px; }
+  .sound-toggle { top: 54px; right: 8px; width: 32px; height: 32px; }
+  .sound-toggle svg { width: 16px; height: 16px; }
+}
+
+/* ===== iPhone notch / home indicator safe areas ===== */
+@supports (padding: env(safe-area-inset-top)) {
+  .top-nav { padding-top: env(safe-area-inset-top); }
+  header { padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right); }
+  footer { padding-bottom: calc(1rem + env(safe-area-inset-bottom)); }
+}
+
+/* ===== Prevent any horizontal overflow ===== */
+html { overflow-x: hidden; }
+img, svg { max-width: 100%; height: auto; }
+</style>
+</head>
+<body>
+<div class="pattern-bg"></div>
+<nav class="top-nav">
+  <div class="container">
+    <div class="nav-logo" onclick="goTo('calculate')">
+      <svg viewBox="0 0 680 280" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="150" cy="140" r="95" fill="#6b1e2e"/>
+        <circle cx="150" cy="140" r="95" fill="none" stroke="#d4a843" stroke-width="3"/>
+        <g transform="translate(150,150)">
+          <path d="M-32,-8 C-32,-26 -14,-30 -2,-16 C10,-30 28,-26 28,-8 C28,10 -2,28 -2,28 C-2,28 -32,10 -32,-8 Z" fill="#d4a843" opacity="0.85" transform="translate(-12,0)"/>
+          <path d="M-28,-8 C-28,-26 -10,-30 2,-16 C14,-30 32,-26 32,-8 C32,10 2,28 2,28 C2,28 -28,10 -28,-8 Z" fill="#f0d896" transform="translate(12,0)"/>
+        </g>
+        <g transform="translate(150,72)">
+          <path d="M-14,8 L-10,-6 L-3,2 L0,-10 L3,2 L10,-6 L14,8 Z" fill="#d4a843"/>
+        </g>
+        <text x="320" y="125" font-size="36" font-weight="500" fill="white" font-family="Poppins, sans-serif">Rishta</text>
+        <text x="320" y="160" font-size="36" font-weight="500" fill="white" font-family="Poppins, sans-serif">Calculator</text>
+      </svg>
+    </div>
+    <button class="nav-btn active" onclick="goTo('calculate')">Calculate</button>
+    <button class="nav-btn" onclick="goTo('vs')">VS Compare</button>
+    <button class="nav-btn" onclick="goTo('quiz')">Quiz</button>
+    <button class="nav-btn" onclick="goTo('halloffame')">Hall of Fame</button>
+  </div>
+</nav>
+<header>
+  <div class="container">
+    <div style="display:flex;align-items:center;gap:12px;margin-bottom:0.5rem;">
+      <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" style="width:42px;height:42px;flex-shrink:0;">
+        <circle cx="50" cy="50" r="48" fill="#6b1e2e"/>
+        <circle cx="50" cy="50" r="48" fill="none" stroke="#d4a843" stroke-width="3"/>
+        <g transform="translate(50,53)">
+          <path d="M-14,-4 C-14,-13 -6,-14 -1,-7 C4,-14 12,-13 12,-4 C12,5 -1,13 -1,13 C-1,13 -14,5 -14,-4 Z" fill="#d4a843" opacity="0.85" transform="translate(-5,0)"/>
+          <path d="M-12,-4 C-12,-13 -4,-14 1,-7 C6,-14 14,-13 14,-4 C14,5 1,13 1,13 C1,13 -12,5 -12,-4 Z" fill="#f0d896" transform="translate(5,0)"/>
+        </g>
+        <g transform="translate(50,30)">
+          <path d="M-7,4 L-5,-3 L-2,1 L0,-5 L2,1 L5,-3 L7,4 Z" fill="#d4a843"/>
+        </g>
+      </svg>
+      <h1 style="margin-bottom:0;">Rishta <span>Calculator</span></h1>
+    </div>
+    <span class="badge-top">✦ AUNTY APPROVED ALGORITHM ✦</span>
+    <p class="subtitle">Naam, umar aur profession daalo — biradari ki sabse honest aunty tumhara rishta score nikalegi. Dil pe mat lena, sirf mazaak hai!</p>
+  </div>
+</header>
+<button class="sound-toggle" id="soundToggle" onclick="toggleSound()" title="Toggle Sound">
+  <svg id="soundOnIcon" viewBox="0 0 24 24" fill="none" stroke="#d4a843" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+    <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+    <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+  </svg>
+  <svg id="soundOffIcon" viewBox="0 0 24 24" fill="none" stroke="#b3a486" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+    <line x1="23" y1="9" x2="17" y2="15"></line>
+    <line x1="17" y1="9" x2="23" y2="15"></line>
+  </svg>
+</button>
+<div class="container">
+
+  <div class="page-section active" id="page-calculate">
+    <div class="main-card">
+      <div class="card-inner">
+        <div class="mode-toggle">
+          <button class="mode-btn active" id="modeSingleBtn" onclick="switchMode('single')">Single Check</button>
+          <button class="mode-btn" id="modeVsBtn" onclick="switchMode('vs')">VS Compare</button>
+        </div>
+        <div id="form-section">
+          <p class="section-label">Apni details bharo</p>
+          <div class="form-grid">
+            <div class="field">
+              <label>Pura Naam</label>
+              <input type="text" id="rName" placeholder="Apna naam likho" maxlength="30">
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label>Umar</label>
+                <input type="number" id="rAge" placeholder="Age" min="16" max="60">
+              </div>
+              <div class="field">
+                <label>Profession</label>
+                <select id="rProf">
+                  <option value="">Chuno</option>
+                  <option value="Doctor">Doctor</option>
+                  <option value="Engineer">Engineer</option>
+                  <option value="GovtJob">Government Job</option>
+                  <option value="Businessman">Businessman</option>
+                  <option value="Student">Student</option>
+                  <option value="Freelancer">Freelancer</option>
+                  <option value="Teacher">Teacher</option>
+                  <option value="Army">Army Officer</option>
+                  <option value="Unemployed">Filhal Free</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label>Shehar</label>
+              <select id="rCity">
+                <option value="">Chuno</option>
+                <option value="Lahore">Lahore</option>
+                <option value="Karachi">Karachi</option>
+                <option value="Islamabad">Islamabad</option>
+                <option value="Faisalabad">Faisalabad</option>
+                <option value="Multan">Multan</option>
+                <option value="Peshawar">Peshawar</option>
+                <option value="Foreign">Foreign (Abroad Settled)</option>
+              </select>
+            </div>
+          </div>
+          <button class="calc-btn" onclick="calculateRishta()">✦ Rishta Score Calculate Karo ✦</button>
+          <button class="surprise-btn" onclick="surpriseMe()">★ Surprise Me — Random Rishta Banao ★</button>
+        </div>
+        <div id="vs-form-section" style="display:none">
+          <p class="section-label">Do logon ka muqabla karo</p>
+          <div class="compare-grid">
+            <div class="compare-col">
+              <h4>Rishta A</h4>
+              <div class="form-grid">
+                <div class="field"><label>Naam</label><input type="text" id="vsNameA" placeholder="Naam" maxlength="20"></div>
+                <div class="field"><label>Umar</label><input type="number" id="vsAgeA" placeholder="Age" min="16" max="60"></div>
+                <div class="field"><label>Profession</label>
+                  <select id="vsProfA">
+                    <option value="">Chuno</option>
+                    <option value="Doctor">Doctor</option>
+                    <option value="Engineer">Engineer</option>
+                    <option value="GovtJob">Govt Job</option>
+                    <option value="Businessman">Business</option>
+                    <option value="Student">Student</option>
+                    <option value="Freelancer">Freelancer</option>
+                    <option value="Teacher">Teacher</option>
+                    <option value="Army">Army</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+            <div class="compare-vs">VS</div>
+            <div class="compare-col">
+              <h4>Rishta B</h4>
+              <div class="form-grid">
+                <div class="field"><label>Naam</label><input type="text" id="vsNameB" placeholder="Naam" maxlength="20"></div>
+                <div class="field"><label>Umar</label><input type="number" id="vsAgeB" placeholder="Age" min="16" max="60"></div>
+                <div class="field"><label>Profession</label>
+                  <select id="vsProfB">
+                    <option value="">Chuno</option>
+                    <option value="Doctor">Doctor</option>
+                    <option value="Engineer">Engineer</option>
+                    <option value="GovtJob">Govt Job</option>
+                    <option value="Businessman">Business</option>
+                    <option value="Student">Student</option>
+                    <option value="Freelancer">Freelancer</option>
+                    <option value="Teacher">Teacher</option>
+                    <option value="Army">Army</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button class="calc-btn" onclick="calculateVS()">✦ Muqabla Karo ✦</button>
+        </div>
+        <div class="result-section" id="resultSection">
+          <div class="gauge-wrap">
+            <svg class="gauge-svg" viewBox="0 0 240 140">
+              <path d="M 20 120 A 100 100 0 0 1 220 120" fill="none" stroke="#f0e6d2" stroke-width="18" stroke-linecap="round"/>
+              <path id="gaugeArc" d="M 20 120 A 100 100 0 0 1 220 120" fill="none" stroke="url(#gaugeGrad)" stroke-width="18" stroke-linecap="round" stroke-dasharray="314" stroke-dashoffset="314" style="transition: stroke-dashoffset 1.2s ease"/>
+              <defs>
+                <linearGradient id="gaugeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#b91c1c"/>
+                  <stop offset="50%" stop-color="#d4a843"/>
+                  <stop offset="100%" stop-color="#166534"/>
+                </linearGradient>
+              </defs>
+            </svg>
+            <div class="gauge-score" id="gaugeScore">0%</div>
+            <div class="gauge-label" id="gaugeLabel">Calculating...</div>
+          </div>
+          <div class="biodata-card" id="biodataCard"></div>
+          <div class="astro-box">
+            <p class="astro-title">✦ Sitaron Ki Raye ✦</p>
+            <p class="astro-text" id="astroText"></p>
+            <div class="astro-stars" id="astroStars"></div>
+          </div>
+          <p class="section-label">Aunty ka tabsara</p>
+          <div class="roast-box" id="roastMain"></div>
+          <div class="roast-box secondary" id="roastSecondary"></div>
+          <div class="city-note" id="cityNote"></div>
+          <div class="action-row">
+            <button class="action-btn whatsapp" onclick="shareWhatsApp()">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M12 0C5.373 0 0 5.373 0 12c0 2.025.504 3.935 1.392 5.607L0 24l6.561-1.371A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm6.18 16.928c-.273.768-1.353 1.408-2.214 1.59-.589.124-1.357.224-3.944-.847-3.312-1.37-5.45-4.728-5.617-4.946-.16-.218-1.354-1.802-1.354-3.438 0-1.636.857-2.44 1.16-2.776.305-.336.665-.42.886-.42.221 0 .444.002.638.012.205.011.48-.078.751.572.273.658.927 2.27.01 2.43.123.16.207.348.041.557-.165.21-.249.336-.479.516-.23.18-.486.4-.207.79.279.39 1.242 1.957 2.667 3.169 1.832 1.566 3.376 2.05 3.844 2.28.468.23.741.196 1.014-.12.273-.315 1.17-1.365 1.482-1.834.312-.469.625-.391 1.04-.235.416.156 2.642 1.247 3.094 1.474.453.227.755.34.866.53.111.19.111 1.1-.162 1.868z"/></svg>
+              Share
+            </button>
+            <button class="action-btn dl-img" onclick="downloadImage()">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+              Image
+            </button>
+            <button class="action-btn again" onclick="resetForm()">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 4v6h6M23 20v-6h-6"/><path d="M20.49 9A9 9 0 005.64 5.64L1 10m22 4l-4.64 4.36A9 9 0 013.51 15"/></svg>
+              Dobara
+            </button>
+          </div>
+        </div>
+        <div class="result-section" id="vsResultSection">
+          <div class="vs-result">
+            <div class="vs-winner" id="vsWinnerText"></div>
+            <div class="vs-bars" id="vsBars"></div>
+            <div class="roast-box" id="vsRoast" style="text-align:left;margin-top:1.25rem"></div>
+          </div>
+          <button class="again-full" onclick="resetVS()" style="margin-top:1.25rem">Dobara Try</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-section" id="page-vs">
+    <div class="main-card">
+      <div class="card-inner">
+        <p class="section-label">Do logon ka muqabla karo</p>
+        <div class="compare-grid">
+          <div class="compare-col">
+            <h4>Rishta A</h4>
+            <div class="form-grid">
+              <div class="field"><label>Naam</label><input type="text" id="vs2NameA" placeholder="Naam" maxlength="20"></div>
+              <div class="field"><label>Umar</label><input type="number" id="vs2AgeA" placeholder="Age" min="16" max="60"></div>
+              <div class="field"><label>Profession</label>
+                <select id="vs2ProfA">
+                  <option value="">Chuno</option>
+                  <option value="Doctor">Doctor</option>
+                  <option value="Engineer">Engineer</option>
+                  <option value="GovtJob">Govt Job</option>
+                  <option value="Businessman">Business</option>
+                  <option value="Student">Student</option>
+                  <option value="Freelancer">Freelancer</option>
+                  <option value="Teacher">Teacher</option>
+                  <option value="Army">Army</option>
+                </select>
+              </div>
+            </div>
+          </div>
+          <div class="compare-vs">VS</div>
+          <div class="compare-col">
+            <h4>Rishta B</h4>
+            <div class="form-grid">
+              <div class="field"><label>Naam</label><input type="text" id="vs2NameB" placeholder="Naam" maxlength="20"></div>
+              <div class="field"><label>Umar</label><input type="number" id="vs2AgeB" placeholder="Age" min="16" max="60"></div>
+              <div class="field"><label>Profession</label>
+                <select id="vs2ProfB">
+                  <option value="">Chuno</option>
+                  <option value="Doctor">Doctor</option>
+                  <option value="Engineer">Engineer</option>
+                  <option value="GovtJob">Govt Job</option>
+                  <option value="Businessman">Business</option>
+                  <option value="Student">Student</option>
+                  <option value="Freelancer">Freelancer</option>
+                  <option value="Teacher">Teacher</option>
+                  <option value="Army">Army</option>
+                </select>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button class="calc-btn" onclick="calculateVS2()">✦ Muqabla Karo ✦</button>
+        <div class="result-section" id="vs2ResultSection">
+          <div class="vs-result">
+            <div class="vs-winner" id="vs2WinnerText"></div>
+            <div class="vs-bars" id="vs2Bars"></div>
+            <div class="roast-box" id="vs2Roast" style="text-align:left;margin-top:1.25rem"></div>
+          </div>
+          <button class="again-full" onclick="resetVS2()" style="margin-top:1.25rem">Dobara Try</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-section" id="page-quiz">
+    <div class="quiz-card">
+      <div class="card-inner">
+        <p class="section-label">Tumhari Rishta Personality Kya Hai?</p>
+        <div id="quizContainer"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-section" id="page-halloffame">
+    <div class="hof-card">
+      <div class="card-inner">
+        <p class="section-label">Hall of Fame — Top Rishta Scores</p>
+        <div id="hofList"></div>
+        <button class="hof-clear-btn" onclick="clearHOF()">Clear Hall of Fame</button>
+      </div>
+    </div>
+  </div>
+
+  <p class="disclaimer">Note: Yeh sirf entertainment ke liye hai, kisi ko emotionally hurt karne ka iraada nahi! 😄</p>
+  <footer>
+    Made with 💛 by <a href="#">Gohar Zaib Gill</a><br>
+    Rishta Calculator — Pakistan's #1 Time Pass App
+  </footer>
+</div>
+<canvas id="exportCanvas" width="1080" height="1080"></canvas>
+<script>
+const roastDB = {
+  Doctor: {
+    main: [
+      n => n+" doctor hai — \"beta bohot acha rishta hai\" sun ke poori biradari line lag jayegi, par \"MBBS ke baad MD, phir FCPS\" sun ke aadhi line wapas chali jayegi.",
+      n => n+" MBBS doctor hai matlab duty 36 ghante, salary itni nahi jitni \"shaan\" expect ki jati hai rishta mein.",
+      n => n+" doctor hone ki wajah se rishta walay \"beta ghar mein hi clinic khulwa dein gay\" wala plan already bana chuke hain."
+    ],
+    sec: [n => "Doctor ka rishta sun ke sas pehle hi din \"beta thora weight kam karlo, photos achi ayengi\" bol degi."]
+  },
+  Engineer: {
+    main: [
+      n => n+" ko \"engineer hai, settle hai\" bola gaya — lekin software house mein 60k pe 12 ghante kaam, \"settle\" kahan hai bhai.",
+      n => n+" engineer hai matlab \"beta UPS bhi theek kar lega, fridge bhi\" — engineering degree multipurpose mistri ban chuki hai.",
+      n => n+" CS engineer hai — rishta wale \"beta IT mein hai, foreign ja sakta hai\" sun ke turant excited ho jate hain."
+    ],
+    sec: [n => "Engineer ka rishta aaye toh sabse pehla sawal hota hai \"beta onsite kab milega?\""]
+  },
+  GovtJob: {
+    main: [
+      n => n+" ke paas govt job hai — ammi turant \"beta pension bhi milegi, ghar bhi mil jayega\" keh ke rishta pakka karwa degi.",
+      n => n+" govt mulazim hai matlab security toh hai, par \"beta thori extra income bhi honi chahiye\" wala taana bhi free mein milega.",
+      n => n+" ka govt job sun ke biradari mein izzat double ho gayi — \"officer hai officer!\" wala tag mil gaya."
+    ],
+    sec: [n => "Govt job wale rishtay mein sabse pehle \"transfer toh nahi hogi?\" wala sawal aata hai."]
+  },
+  Businessman: {
+    main: [
+      n => n+" businessman hai — \"apna kaam hai\" jiska asal matlab koi nahi janta.",
+      n => n+" ka business hai matlab \"beta paisa hi paisa hai\" sun ke biradari excited, lekin \"kis cheez ka business hai?\" kabhi clear nahi milta.",
+      n => n+" businessman hone ki wajah se rishta mein \"gaari konsi hai\" pehla sawal hota hai."
+    ],
+    sec: [n => "Business wale rishtay mein \"stable income\" ka concept thoda flexible hota hai."]
+  },
+  Student: {
+    main: [
+      n => n+" abhi student hai — rishta walay \"abhi se baat kar lete hain, baad mein dekhenge\" bol ke 5 saal wait karwayenge.",
+      n => n+" parh rahay hain — matlab \"degree complete honay dein phir baat karte hain\" wala standard jawab milega.",
+      n => n+" student honay ki wajah se sabse pehla sawal hota hai \"konsa semester hai, kab tak free honge?\""
+    ],
+    sec: [n => "Student wala rishta usually \"abhi nahi, baad mein\" ki file mein chala jata hai."]
+  },
+  Freelancer: {
+    main: [
+      n => n+" freelancer hai — \"online kaam karta hai\" sun ke poora khandaan confuse ho jayega ke naukri hai ya nahi.",
+      n => n+" ki income stable nahi lagti rishta walon ko, chahe Fiverr pe kitni hi sales ho jayein.",
+      n => n+" freelancer hai matlab \"beta ghar baith ke kya karte ho\" sawal har dawat pe milega."
+    ],
+    sec: [n => "Freelancing samjhana mushkil hai jab tak koi khud usi field mein na ho."]
+  },
+  Teacher: {
+    main: [
+      n => n+" teacher hai — \"beta bachon ko bhi parha lengi/lenge\" wala double duty already assign ho chuki hai.",
+      n => n+" ka teaching profession sun ke \"izzat wala kaam hai\" wala compliment milega."
+    ],
+    sec: [n => "Teacher ka rishta aaye toh summer vacations sab se zyada discuss hoti hain."]
+  },
+  Army: {
+    main: [
+      n => n+" army officer hai — biradari mein turant \"mashallah, ghar ki shaan ban gayi\" wala tag mil jayega.",
+      n => n+" ka army mein hona sun ke sabse pehla sawal \"posting kahan hai\" hota hai."
+    ],
+    sec: [n => "Army wale rishtay mein discipline pe sab se zyada zor diya jata hai."]
+  },
+  Unemployed: {
+    main: [
+      n => n+" filhal free hain — rishta market mein ye sabse honest category hai, koi sugar coating nahi.",
+      n => n+" ka status \"kaam dhoond raha/rahi hoon\" hai — rishta walay \"beta settle ho jao pehle\" wala advice free mein denge."
+    ],
+    sec: [n => "Is category mein patience sabse zyada chahiye hoti hai."]
+  }
+};
+
+const cityNotes = {
+  Lahore: n => n+" Lahore se hain — \"khanay ka shauq, par diet bhi follow karte hain\" wala balance dikhana parega.",
+  Karachi: n => n+" Karachi se hain — traffic mein 2 ghante late hona normal samjha jayega.",
+  Islamabad: n => n+" Islamabad se hain — \"sophisticated, calm nature\" wala tag automatically mil jata hai.",
+  Faisalabad: n => n+" Faisalabad se hain — textile city ka banda/bandi hai, \"business sense\" wala compliment milega.",
+  Multan: n => n+" Multan se hain — \"mehmaan nawazi\" automatically expect ki jayegi.",
+  Peshawar: n => n+" Peshawar se hain — \"ghairat aur izzat\" wale dialogues sabse zyada milengay.",
+  Foreign: n => n+" foreign settled hain — yahi ek line biradari mein top priority bana degi."
+};
+
+const astroLines = [
+  n => n+" ke sitaray keh rahe hain — \"rishta hone se pehle 3 baar nazar utarwana zaroori hai.\"",
+  n => n+" ka burj keh raha hai — sabse acha rishta wahi hoga jo \"pehli mulaqat mein chai pe rishta tay\" wale style se aaye.",
+  n => n+" ke sitaron ke mutabiq mangal/shani ka koi asar nahi, bas khalas aunty ki raye sab se important hai.",
+  n => n+" ke liye sitaray \"abhi sabr karo, sahi waqt aayega\" wala generic advice de rahe hain.",
+  n => n+" ki kismat mein likha hai — rishta tay hone se pehle kam az kam 5 dafa \"sochna parega\" sunna parega.",
+  n => n+" ke sitaron ne clearly mana kiya hai astrology pe zyada bharosa karne se."
+];
+
+const randomNames = ["Ahmed Raza","Fatima Khan","Ali Hassan","Ayesha Malik","Bilal Shah","Zainab Bibi","Omar Farooq","Hira Saleem","Hassan Ali","Sana Tariq","Usman Ghani","Nadia Parveen","Faisal Naveed","Mehwish Noor","Kamran Akmal","Rabia Aslam","Danish Sheikh","Amber Javed","Saad Qureshi","Laiba Akhtar","Haris Butt","Sobia Khan","Taimoor Shah","Yumna Aziz","Rizwan Ahmed"];
+const randomProfessions = ["Doctor","Engineer","GovtJob","Businessman","Student","Freelancer","Teacher","Army","Unemployed"];
+const randomCities = ["Lahore","Karachi","Islamabad","Faisalabad","Multan","Peshawar","Foreign"];
+
+let currentPage = "calculate";
+
+function goTo(page) {
+  currentPage = page;
+  document.querySelectorAll(".nav-btn").forEach(function(b){ b.classList.remove("active"); });
+  document.querySelectorAll(".page-section").forEach(function(s){ s.classList.remove("active"); });
+  var btns = document.querySelectorAll(".nav-btn");
+  var map = { calculate: 0, vs: 1, quiz: 2, halloffame: 3 };
+  if (btns[map[page]]) btns[map[page]].classList.add("active");
+  document.getElementById("page-" + page).classList.add("active");
+  window.scrollTo({ top: 0, behavior: "smooth" });
+  if (page === "quiz") initQuiz();
+  if (page === "halloffame") renderHOF();
+}
+
+function switchMode(mode) {
+  if (mode === "single") {
+    document.getElementById("modeSingleBtn").classList.add("active");
+    document.getElementById("modeVsBtn").classList.remove("active");
+    document.getElementById("form-section").style.display = "block";
+    document.getElementById("vs-form-section").style.display = "none";
+    document.getElementById("resultSection").classList.remove("show");
+    document.getElementById("vsResultSection").classList.remove("show");
+  } else {
+    document.getElementById("modeVsBtn").classList.add("active");
+    document.getElementById("modeSingleBtn").classList.remove("active");
+    document.getElementById("form-section").style.display = "none";
+    document.getElementById("vs-form-section").style.display = "block";
+    document.getElementById("resultSection").classList.remove("show");
+    document.getElementById("vsResultSection").classList.remove("show");
+  }
+}
+
+var audioCtx;
+var soundMuted = localStorage.getItem("rishtaMuted") === "1";
+
+function initAudio() {
+  try { audioCtx = audioCtx || new (window.AudioContext || window.webkitAudioContext)(); } catch(e) {}
+}
+
+function updateSoundIcon() {
+  document.getElementById("soundOnIcon").style.display = soundMuted ? "none" : "block";
+  document.getElementById("soundOffIcon").style.display = soundMuted ? "block" : "none";
+}
+
+function toggleSound() {
+  soundMuted = !soundMuted;
+  localStorage.setItem("rishtaMuted", soundMuted ? "1" : "0");
+  updateSoundIcon();
+  if (!soundMuted) { initAudio(); playTick(); }
+}
+
+function ensureCtx() {
+  if (soundMuted) return false;
+  initAudio();
+  return !!audioCtx;
+}
+
+function playTone(freq, startTime, dur, vol, type) {
+  if (!audioCtx) return;
+  var osc = audioCtx.createOscillator();
+  var gain = audioCtx.createGain();
+  osc.connect(gain);
+  gain.connect(audioCtx.destination);
+  osc.frequency.value = freq;
+  osc.type = type || "sine";
+  gain.gain.setValueAtTime(0.001, startTime);
+  gain.gain.exponentialRampToValueAtTime(vol || 0.12, startTime + 0.015);
+  gain.gain.exponentialRampToValueAtTime(0.001, startTime + dur);
+  osc.start(startTime);
+  osc.stop(startTime + dur);
+}
+
+function playTick() {
+  if (!ensureCtx()) return;
+  try {
+    var t = audioCtx.currentTime;
+    playTone(1200, t, 0.06, 0.08, "square");
+  } catch(e) {}
+}
+
+function playSadTrombone() {
+  if (!ensureCtx()) return;
+  try {
+    var t = audioCtx.currentTime;
+    var notes = [392, 370, 349.23];
+    notes.forEach(function(f, i) {
+      playTone(f, t + i * 0.25, 0.35, 0.1, "sawtooth");
+    });
+    playTone(261.63, t + 0.75, 0.6, 0.08, "sawtooth");
+  } catch(e) {}
+}
+
+function playNeutralHmm() {
+  if (!ensureCtx()) return;
+  try {
+    var t = audioCtx.currentTime;
+    playTone(330, t, 0.5, 0.08, "sine");
+    playTone(330, t + 0.5, 0.3, 0.06, "sine");
+  } catch(e) {}
+}
+
+function playSuccessChime() {
+  if (!ensureCtx()) return;
+  try {
+    var t = audioCtx.currentTime;
+    var notes = [523.25, 659.25, 783.99];
+    notes.forEach(function(f, i) {
+      playTone(f, t + i * 0.1, 0.4, 0.12, "sine");
+    });
+  } catch(e) {}
+}
+
+function playFanfare() {
+  if (!ensureCtx()) return;
+  try {
+    var t = audioCtx.currentTime;
+    var notes = [523.25, 587.33, 659.25, 783.99, 1046.5];
+    notes.forEach(function(f, i) {
+      playTone(f, t + i * 0.1, 0.5, 0.13, "sine");
+      playTone(f * 1.5, t + i * 0.1, 0.5, 0.04, "triangle");
+    });
+  } catch(e) {}
+}
+
+function playDrumRoll(callback) {
+  if (!ensureCtx()) { if (callback) callback(); return; }
+  try {
+    var t = audioCtx.currentTime;
+    for (var i = 0; i < 18; i++) {
+      var f = 150 + (i % 2) * 80;
+      playTone(f, t + i * 0.035, 0.04, 0.06, "square");
+    }
+    setTimeout(callback || function(){}, 650);
+  } catch(e) { if (callback) callback(); }
+}
+
+function playVictoryChime() {
+  if (!ensureCtx()) return;
+  try {
+    var t = audioCtx.currentTime;
+    var notes = [523.25, 659.25, 783.99, 1046.5];
+    notes.forEach(function(f, i) {
+      playTone(f, t + i * 0.08, 0.35, 0.11, "sine");
+    });
+  } catch(e) {}
+}
+
+function playPop() {
+  if (!ensureCtx()) return;
+  try {
+    var t = audioCtx.currentTime;
+    playTone(800, t, 0.08, 0.1, "sine");
+    playTone(600, t + 0.04, 0.06, 0.06, "sine");
+  } catch(e) {}
+}
+
+function playQuizReveal() {
+  if (!ensureCtx()) return;
+  try {
+    var t = audioCtx.currentTime;
+    var notes = [440, 554.37, 659.25, 880];
+    notes.forEach(function(f, i) {
+      playTone(f, t + i * 0.12, 0.5, 0.12, "sine");
+    });
+  } catch(e) {}
+}
+
+function playResultSound(score) {
+  if (score < 45) playSadTrombone();
+  else if (score < 65) playNeutralHmm();
+  else if (score < 85) playSuccessChime();
+  else playFanfare();
+}
+
+function calcScoreFor(name, age, prof) {
+  var hash = 0;
+  var str = (name || "").toLowerCase() + age + prof;
+  for (var i = 0; i < str.length; i++) hash = (hash * 31 + str.charCodeAt(i)) & 0xffffffff;
+  hash = Math.abs(hash);
+  return { score: 35 + (hash % 64), hash: hash };
+}
+function getHOF() {
+  try { return JSON.parse(localStorage.getItem("rishtaHOF") || "[]"); } catch(e) { return []; }
+}
+function saveHOF(list) {
+  localStorage.setItem("rishtaHOF", JSON.stringify(list));
+}
+function addToHOF(name, score, profession, city) {
+  var list = getHOF();
+  list.push({ name: name, score: score, profession: profession, city: city, timestamp: Date.now() });
+  list.sort(function(a,b){ return b.score - a.score; });
+  if (list.length > 50) list.length = 50;
+  saveHOF(list);
+}
+function renderHOF() {
+  var list = getHOF();
+  var el = document.getElementById("hofList");
+  if (!list.length) {
+    el.innerHTML = '<div class="hof-empty"><div class="hof-empty-icon">🏆</div><div class="hof-empty-text">Abhi tak koi score nahi hai!<br>Pehla rishta calculate karo aur Hall of Fame mein jagah banao.</div></div>';
+    return;
+  }
+  var top = list.slice(0, 10);
+  var html = '<ul class="hof-list">';
+  top.forEach(function(item, i) {
+    var rankClass = "";
+    var rankContent = (i + 1);
+    if (i === 0) { rankClass = "crown"; rankContent = "👑"; }
+    else if (i === 1) { rankClass = "gold"; rankContent = "🥈"; }
+    else if (i === 2) { rankClass = "silver"; rankContent = "🥉"; }
+    var dateStr = new Date(item.timestamp).toLocaleDateString("en-PK", { day: "numeric", month: "short" });
+    html += '<li class="hof-item">' +
+      '<span class="hof-rank ' + rankClass + '">' + rankContent + '</span>' +
+      '<div class="hof-info">' +
+        '<div class="hof-name">' + item.name + '</div>' +
+        '<div class="hof-meta">' + (item.profession || '') + (item.city ? ' • ' + item.city : '') + (dateStr ? ' • ' + dateStr : '') + '</div>' +
+      '</div>' +
+      '<span class="hof-score">' + item.score + '%</span>' +
+    '</li>';
+  });
+  html += '</ul>';
+  el.innerHTML = html;
+}
+function clearHOF() {
+  if (confirm("Hall of Fame saaf karna chahte ho?")) {
+    localStorage.removeItem("rishtaHOF");
+    renderHOF();
+  }
+}
+
+var lastResult = {};
+
+function calculateRishta() {
+  var name = document.getElementById("rName").value.trim() || "Yeh banda/bandi";
+  var age = parseInt(document.getElementById("rAge").value) || 0;
+  var prof = document.getElementById("rProf").value;
+  var city = document.getElementById("rCity").value;
+  if (!prof) { alert("Profession toh chuno yaar!"); return; }
+  if (!city) { alert("Shehar bhi batao!"); return; }
+  if (!age || age < 16) { alert("Sahi age daalo!"); return; }
+  var hash = 0;
+  var str = name.toLowerCase() + age + prof + city;
+  for (var i = 0; i < str.length; i++) hash = (hash * 31 + str.charCodeAt(i)) & 0xffffffff;
+  hash = Math.abs(hash);
+  var score = 35 + (hash % 64);
+  document.getElementById("form-section").style.display = "none";
+  document.getElementById("resultSection").classList.add("show");
+  renderResult(score, name, age, prof, city, hash);
+  addToHOF(name, score, prof.replace("GovtJob","Government Job"), city);
+  playTick();
+  setTimeout(function(){ playResultSound(score); }, 200);
+  window.scrollTo({ top: document.getElementById("resultSection").offsetTop - 20, behavior: "smooth" });
+}
+
+function renderResult(score, name, age, prof, city, hash) {
+  lastResult = { score: score, name: name, age: age, prof: prof, city: city };
+  var circumference = 314;
+  var offset = circumference - (circumference * score / 100);
+  document.getElementById("gaugeArc").style.strokeDashoffset = 314;
+  setTimeout(function(){ document.getElementById("gaugeArc").style.strokeDashoffset = offset; }, 100);
+  document.getElementById("gaugeScore").textContent = score + "%";
+  var labelEl = document.getElementById("gaugeLabel");
+  var labelText, labelClass;
+  if (score < 45) { labelText = "Rishta Rejected"; labelClass = "rejected"; }
+  else if (score < 65) { labelText = "Borderline Case"; labelClass = "borderline"; }
+  else if (score < 85) { labelText = "Rishta Approved"; labelClass = "approved"; }
+  else { labelText = "Golden Rishta"; labelClass = "golden"; }
+  labelEl.textContent = labelText;
+  labelEl.className = "gauge-label " + labelClass;
+  document.getElementById("biodataCard").innerHTML =
+    '<div class="biodata-row"><span class="label">Naam</span><span class="value">'+name+'</span></div>' +
+    '<div class="biodata-row"><span class="label">Umar</span><span class="value">'+age+' saal</span></div>' +
+    '<div class="biodata-row"><span class="label">Profession</span><span class="value">'+prof.replace("GovtJob","Government Job")+'</span></div>' +
+    '<div class="biodata-row"><span class="label">Shehar</span><span class="value">'+city+'</span></div>' +
+    '<div class="biodata-row"><span class="label">Status</span><span class="value">'+score+'% Rishta Material</span></div>';
+  var profData = roastDB[prof];
+  var mainIdx = hash % profData.main.length;
+  var secIdx = (hash + (age || 0)) % profData.sec.length;
+  document.getElementById("roastMain").textContent = profData.main[mainIdx](name);
+  document.getElementById("roastSecondary").textContent = profData.sec[secIdx](name);
+  document.getElementById("cityNote").textContent = cityNotes[city](name);
+  var astroIdx = hash % astroLines.length;
+  document.getElementById("astroText").textContent = astroLines[astroIdx](name);
+  var filledStars = 1 + (hash % 5);
+  var starsHtml = "";
+  for (var s = 1; s <= 5; s++) {
+    starsHtml += '<span class="' + (s <= filledStars ? 'filled' : '') + '">★</span>';
+  }
+  document.getElementById("astroStars").innerHTML = starsHtml;
+}
+
+function resetForm() {
+  document.getElementById("rName").value = "";
+  document.getElementById("rAge").value = "";
+  document.getElementById("rProf").value = "";
+  document.getElementById("rCity").value = "";
+  document.getElementById("resultSection").classList.remove("show");
+  document.getElementById("form-section").style.display = "block";
+  document.getElementById("gaugeArc").style.strokeDashoffset = 314;
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function shareWhatsApp() {
+  var score = document.getElementById("gaugeScore").textContent;
+  var label = document.getElementById("gaugeLabel").textContent;
+  var msg = "Mera Rishta Score: " + score + " (" + label + ")\n\nApna bhi check karo!\nRishta Calculator — Pakistan's #1 Time Pass App";
+  window.open("https://wa.me/?text=" + encodeURIComponent(msg), "_blank");
+}
+
+function surpriseMe() {
+  var name = randomNames[Math.floor(Math.random() * randomNames.length)];
+  var age = 22 + Math.floor(Math.random() * 14);
+  var prof = randomProfessions[Math.floor(Math.random() * randomProfessions.length)];
+  var city = randomCities[Math.floor(Math.random() * randomCities.length)];
+  document.getElementById("rName").value = name;
+  document.getElementById("rAge").value = age;
+  document.getElementById("rProf").value = prof;
+  document.getElementById("rCity").value = city;
+  calculateRishta();
+}
+function calculateVS() {
+  var nameA = document.getElementById("vsNameA").value.trim() || "Rishta A";
+  var ageA = parseInt(document.getElementById("vsAgeA").value) || 0;
+  var profA = document.getElementById("vsProfA").value;
+  var nameB = document.getElementById("vsNameB").value.trim() || "Rishta B";
+  var ageB = parseInt(document.getElementById("vsAgeB").value) || 0;
+  var profB = document.getElementById("vsProfB").value;
+  if (!profA || !profB) { alert("Dono ki profession chuno!"); return; }
+  if (!ageA || !ageB) { alert("Dono ki age daalo!"); return; }
+  var resA = calcScoreFor(nameA, ageA, profA);
+  var resB = calcScoreFor(nameB, ageB, profB);
+  document.getElementById("vs-form-section").style.display = "none";
+  document.getElementById("vsResultSection").classList.add("show");
+  var winner = resA.score >= resB.score ? nameA : nameB;
+  var winnerScore = Math.max(resA.score, resB.score);
+  document.getElementById("vsWinnerText").textContent = "Aunty ki pasand: " + winner + " (" + winnerScore + "%)";
+  document.getElementById("vsBars").innerHTML =
+    '<div class="vs-bar-row"><span class="vs-bar-name">'+nameA+'</span><div class="vs-bar-track"><div class="vs-bar-fill a" style="width:0%" id="barA"></div></div><span class="vs-bar-pct">'+resA.score+'%</span></div>' +
+    '<div class="vs-bar-row"><span class="vs-bar-name">'+nameB+'</span><div class="vs-bar-track"><div class="vs-bar-fill b" style="width:0%" id="barB"></div></div><span class="vs-bar-pct">'+resB.score+'%</span></div>';
+  setTimeout(function(){
+    document.getElementById("barA").style.width = resA.score + "%";
+    document.getElementById("barB").style.width = resB.score + "%";
+  }, 100);
+  var diff = Math.abs(resA.score - resB.score);
+  var vsRoastText;
+  if (diff < 10) {
+    vsRoastText = "Yaar dono mein zyada farq nahi — aunty confuse ho jayegi kis ko pehle ghar bulaye. Dono hi \"thik thaak\" category mein hain.";
+  } else {
+    var loser = resA.score > resB.score ? nameB : nameA;
+    vsRoastText = loser + " ko thora extra effort lagana parega — biodata mein \"Honhaar Scholar\" jaisa kuch likhwana parega.";
+  }
+  document.getElementById("vsRoast").textContent = vsRoastText;
+  playDrumRoll(function(){ playVictoryChime(); });
+}
+
+function resetVS() {
+  document.getElementById("vsNameA").value = "";
+  document.getElementById("vsAgeA").value = "";
+  document.getElementById("vsProfA").value = "";
+  document.getElementById("vsNameB").value = "";
+  document.getElementById("vsAgeB").value = "";
+  document.getElementById("vsProfB").value = "";
+  document.getElementById("vsResultSection").classList.remove("show");
+  document.getElementById("vs-form-section").style.display = "block";
+}
+
+function calculateVS2() {
+  var nameA = document.getElementById("vs2NameA").value.trim() || "Rishta A";
+  var ageA = parseInt(document.getElementById("vs2AgeA").value) || 0;
+  var profA = document.getElementById("vs2ProfA").value;
+  var nameB = document.getElementById("vs2NameB").value.trim() || "Rishta B";
+  var ageB = parseInt(document.getElementById("vs2AgeB").value) || 0;
+  var profB = document.getElementById("vs2ProfB").value;
+  if (!profA || !profB) { alert("Dono ki profession chuno!"); return; }
+  if (!ageA || !ageB) { alert("Dono ki age daalo!"); return; }
+  var resA = calcScoreFor(nameA, ageA, profA);
+  var resB = calcScoreFor(nameB, ageB, profB);
+  document.getElementById("vs2ResultSection").classList.add("show");
+  var winner = resA.score >= resB.score ? nameA : nameB;
+  var winnerScore = Math.max(resA.score, resB.score);
+  document.getElementById("vs2WinnerText").textContent = "Aunty ki pasand: " + winner + " (" + winnerScore + "%)";
+  document.getElementById("vs2Bars").innerHTML =
+    '<div class="vs-bar-row"><span class="vs-bar-name">'+nameA+'</span><div class="vs-bar-track"><div class="vs-bar-fill a" style="width:0%" id="bar2A"></div></div><span class="vs-bar-pct">'+resA.score+'%</span></div>' +
+    '<div class="vs-bar-row"><span class="vs-bar-name">'+nameB+'</span><div class="vs-bar-track"><div class="vs-bar-fill b" style="width:0%" id="bar2B"></div></div><span class="vs-bar-pct">'+resB.score+'%</span></div>';
+  setTimeout(function(){
+    document.getElementById("bar2A").style.width = resA.score + "%";
+    document.getElementById("bar2B").style.width = resB.score + "%";
+  }, 100);
+  var diff = Math.abs(resA.score - resB.score);
+  var vsRoastText;
+  if (diff < 10) {
+    vsRoastText = "Yaar dono mein zyada farq nahi — aunty confuse ho jayegi kis ko pehle ghar bulaye.";
+  } else {
+    var loser = resA.score > resB.score ? nameB : nameA;
+    vsRoastText = loser + " ko thora extra effort lagana parega — biodata mein \"Honhaar Scholar\" jaisa kuch likhwana parega.";
+  }
+  document.getElementById("vs2Roast").textContent = vsRoastText;
+  playDrumRoll(function(){ playVictoryChime(); });
+  window.scrollTo({ top: document.getElementById("vs2ResultSection").offsetTop - 20, behavior: "smooth" });
+}
+
+function resetVS2() {
+  document.getElementById("vs2NameA").value = "";
+  document.getElementById("vs2AgeA").value = "";
+  document.getElementById("vs2ProfA").value = "";
+  document.getElementById("vs2NameB").value = "";
+  document.getElementById("vs2AgeB").value = "";
+  document.getElementById("vs2ProfB").value = "";
+  document.getElementById("vs2ResultSection").classList.remove("show");
+}
+var quizQuestions = [
+  {
+    q: "Sunday ko ghar pe mehmaan aa jayein toh?",
+    opts: [
+      "Turant chai nashta lagao, mehmaan nawazi mode on!",
+      "Darwaza band karo aur pretend karo ghar mein koi nahi",
+      "Ammi ko bolao, tum bathroom mein chhup jao",
+      "Mehmaan ko hi bol do \"aap chai bana lo, main busy hoon\""
+    ],
+    types: [0, 1, 2, 3]
+  },
+  {
+    q: "Shaadi mein dance karoge ya corner mein khade rahoge?",
+    opts: [
+      "Full energy, DJ ke saamne sabse aage!",
+      "Sirf chai ke paas khada rahunga, thoda hasi mazaak",
+      "Stage pe kabza kar lunga, mic bhi cheen lunga",
+      "Ammi ke saath baith ke logon ko judge karunga"
+    ],
+    types: [0, 1, 2, 3]
+  },
+  {
+    q: "Rishta walay puchein 'kaam kya karte ho' toh jawab?",
+    opts: [
+      "Proud se batao — stable job hai, benefits hain",
+      "\"Online kaam karta hoon\" — detail mat poocho!",
+      "\"Apna business hai\" — confusion level: 100",
+      "\"Abhi parh raha/rahi hoon\" — 5 saal se yehi jawab hai"
+    ],
+    types: [0, 1, 2, 3]
+  },
+  {
+    q: "Sasural walon se pehli mulaqat mein kya karoge?",
+    opts: [
+      "Dress code perfect, gifts le ke jao, impress mode ON",
+      "Casual jao, confidence se baat karo, flow mein raho",
+      "Drama queen/king mode — full emotional speech do",
+      "Chup chaap khana khao, bas izzat se baitho"
+    ],
+    types: [0, 1, 2, 3]
+  },
+  {
+    q: "Ammi kahein 'rishta pakka karo' toh?",
+    opts: [
+      "Pehle family se milo, phir decision lo — responsible!",
+      "\"Abhi nahi ammi\" — 100 baar sun chuka hoon yeh",
+      "\"Theek hai ammi, lekin meri marzi se!\" — dramatic exit",
+      "\"Jaisa aap kahein ammi\" — khalas aunty approved"
+    ],
+    types: [0, 1, 2, 3]
+  }
+];
+
+var personalityTypes = [
+  {
+    name: "Perfect Bahu/Damaad Material",
+    icon: "👩‍👧‍👦",
+    desc: "Tum toh rishta market ka gold standard ho! Responsible, presentable, aur family values intact. Aunty kehti hai 'iska rishta pakka karo' — aur bilkul sahi kehti hai!"
+  },
+  {
+    name: "Free Spirit — Sambhal Ke",
+    icon: "🦅",
+    desc: "Tum thoda independent ho, thoda wild. Rishta mein adjust karna parega, lekin boring bilkul nahi ho! Aunty thodi nervous hai, lekin intrigued bhi."
+  },
+  {
+    name: "Drama Queen/King Approved",
+    icon: "🎭",
+    desc: "Tumhare andar ek full drama serial hai! Emotions, dialogues, entries sab filmy hai. Rishta boring nahi hoga — guaranteed! Aunty ka BP thoda badhega par entertainment full."
+  },
+  {
+    name: "Khalas Aunty Ki Pasand",
+    icon: "👌",
+    desc: "Tum toh seedhe aunty ki wishlist mein ho! Chup chaap, tameez se, jo bola woh karo. Aunty ne already rishta finalize kar diya hai. Bas haath mein laddoo baki hai."
+  }
+];
+
+var quizState = { current: 0, answers: [] };
+
+function initQuiz() {
+  quizState = { current: 0, answers: [] };
+  renderQuiz();
+}
+
+function renderQuiz() {
+  var container = document.getElementById("quizContainer");
+  var q = quizState.current;
+  if (q >= quizQuestions.length) {
+    showQuizResult();
+    return;
+  }
+  var question = quizQuestions[q];
+  var html = '<div class="quiz-progress">';
+  for (var i = 0; i < quizQuestions.length; i++) {
+    var dotClass = "quiz-dot";
+    if (i < q) dotClass += " done";
+    else if (i === q) dotClass += " current";
+    html += '<div class="' + dotClass + '"></div>';
+  }
+  html += '</div>';
+  html += '<div class="quiz-q">Q' + (q+1) + '. ' + question.q + '</div>';
+  html += '<div class="quiz-opts">';
+  question.opts.forEach(function(opt, i) {
+    var selClass = quizState.answers[q] === i ? " selected" : "";
+    html += '<button class="quiz-opt' + selClass + '" onclick="selectQuiz(' + q + ',' + i + ')">' + opt + '</button>';
+  });
+  html += '</div>';
+  html += '<button class="quiz-next" id="quizNextBtn" onclick="nextQuiz()" ' + (quizState.answers[q] === undefined ? 'disabled' : '') + '>' + (q === quizQuestions.length - 1 ? 'Result Dekho' : 'Agla Sawal') + '</button>';
+  if (q > 0) {
+    html += '<button class="quiz-back" onclick="prevQuiz()">Pichla Sawal</button>';
+  }
+  container.innerHTML = html;
+}
+
+function selectQuiz(q, i) {
+  quizState.answers[q] = i;
+  playPop();
+  renderQuiz();
+}
+
+function nextQuiz() {
+  if (quizState.answers[quizState.current] === undefined) return;
+  quizState.current++;
+  renderQuiz();
+  window.scrollTo({ top: document.getElementById("page-quiz").offsetTop - 20, behavior: "smooth" });
+}
+
+function prevQuiz() {
+  if (quizState.current > 0) {
+    quizState.current--;
+    renderQuiz();
+  }
+}
+
+function showQuizResult() {
+  var counts = [0, 0, 0, 0];
+  quizState.answers.forEach(function(ans, i) {
+    if (ans !== undefined) {
+      var type = quizQuestions[i].types[ans];
+      counts[type]++;
+    }
+  });
+  var maxIdx = 0;
+  var maxVal = 0;
+  counts.forEach(function(c, i) { if (c > maxVal) { maxVal = c; maxIdx = i; } });
+  var personality = personalityTypes[maxIdx];
+  playQuizReveal();
+  var container = document.getElementById("quizContainer");
+  container.innerHTML =
+    '<div class="quiz-result">' +
+      '<div class="quiz-badge">' +
+        '<div class="quiz-badge-icon">' + personality.icon + '</div>' +
+        '<div class="quiz-badge-title">' + personality.name + '</div>' +
+        '<div class="quiz-badge-desc">' + personality.desc + '</div>' +
+        '<div class="quiz-badge-name">✦ Rishta Calculator ✦</div>' +
+      '</div>' +
+      '<div class="quiz-actions">' +
+        '<button class="quiz-share-btn whatsapp" onclick="shareQuizWhatsApp(\'' + personality.name.replace(/'/g,"\\'") + '\')">' +
+          '<svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M12 0C5.373 0 0 5.373 0 12c0 2.025.504 3.935 1.392 5.607L0 24l6.561-1.371A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm6.18 16.928c-.273.768-1.353 1.408-2.214 1.59-.589.124-1.357.224-3.944-.847-3.312-1.37-5.45-4.728-5.617-4.946-.16-.218-1.354-1.802-1.354-3.438 0-1.636.857-2.44 1.16-2.776.305-.336.665-.42.886-.42.221 0 .444.002.638.012.205.011.48-.078.751.572.273.658.927 2.27.01 2.43.123.16.207.348.041.557-.165.21-.249.336-.479.516-.23.18-.486.4-.207.79.279.39 1.242 1.957 2.667 3.169 1.832 1.566 3.376 2.05 3.844 2.28.468.23.741.196 1.014-.12.273-.315 1.17-1.365 1.482-1.834.312-.469.625-.391 1.04-.235.416.156 2.642 1.247 3.094 1.474.453.227.755.34.866.53.111.19.111 1.1-.162 1.868z"/></svg>' +
+          'Share on WhatsApp' +
+        '</button>' +
+        '<button class="quiz-share-btn again" onclick="initQuiz()">Dobara Quiz Karo</button>' +
+      '</div>' +
+    '</div>';
+}
+
+function shareQuizWhatsApp(personality) {
+  var msg = "Mera Rishta Personality hai: " + personality + "\n\nTum bhi check karo!\nRishta Calculator — Pakistan's #1 Time Pass App";
+  window.open("https://wa.me/?text=" + encodeURIComponent(msg), "_blank");
+}
+function downloadImage() {
+  var canvas = document.getElementById("exportCanvas");
+  var ctx = canvas.getContext("2d");
+  var w = 1080, h = 1080;
+  canvas.width = w;
+  canvas.height = h;
+
+  // Background gradient
+  var bg = ctx.createLinearGradient(0, 0, w, h);
+  bg.addColorStop(0, "#fdf6e8");
+  bg.addColorStop(1, "#f5e6c8");
+  ctx.fillStyle = bg;
+  ctx.fillRect(0, 0, w, h);
+
+  // Decorative dots pattern
+  ctx.fillStyle = "rgba(107,30,46,0.04)";
+  for (var px = 0; px < w; px += 40) {
+    for (var py = 0; py < h; py += 40) {
+      ctx.beginPath();
+      ctx.arc(px, py, 2, 0, Math.PI * 2);
+      ctx.fill();
+    }
+  }
+
+  // Top maroon banner
+  var headerGrad = ctx.createLinearGradient(0, 0, w, 0);
+  headerGrad.addColorStop(0, "#6b1e2e");
+  headerGrad.addColorStop(1, "#4a1420");
+  ctx.fillStyle = headerGrad;
+  ctx.beginPath();
+  ctx.moveTo(0, 0);
+  ctx.lineTo(w, 0);
+  ctx.lineTo(w, 220);
+  ctx.quadraticCurveTo(w / 2, 270, 0, 220);
+  ctx.closePath();
+  ctx.fill();
+
+  // Gold accent circle top right
+  ctx.fillStyle = "rgba(212,168,67,0.15)";
+  ctx.beginPath();
+  ctx.arc(w - 60, 60, 100, 0, Math.PI * 2);
+  ctx.fill();
+
+  // Logo circle
+  var logoX = 120, logoY = 110, logoR = 50;
+  ctx.beginPath();
+  ctx.arc(logoX, logoY, logoR, 0, Math.PI * 2);
+  ctx.fillStyle = "#6b1e2e";
+  ctx.fill();
+  ctx.strokeStyle = "#d4a843";
+  ctx.lineWidth = 3;
+  ctx.stroke();
+
+  // Hearts in logo
+  ctx.save();
+  ctx.translate(logoX, logoY + 5);
+  ctx.scale(0.55, 0.55);
+  ctx.beginPath();
+  ctx.moveTo(-32, -8);
+  ctx.bezierCurveTo(-32, -26, -14, -30, -2, -16);
+  ctx.bezierCurveTo(10, -30, 28, -26, 28, -8);
+  ctx.bezierCurveTo(28, 10, -2, 28, -2, 28);
+  ctx.bezierCurveTo(-2, 28, -32, 10, -32, -8);
+  ctx.closePath();
+  ctx.fillStyle = "#d4a843";
+  ctx.globalAlpha = 0.85;
+  ctx.translate(-12, 0);
+  ctx.fill();
+  ctx.globalAlpha = 1;
+  ctx.translate(24, 0);
+  ctx.beginPath();
+  ctx.moveTo(-28, -8);
+  ctx.bezierCurveTo(-28, -26, -10, -30, 2, -16);
+  ctx.bezierCurveTo(14, -30, 32, -26, 32, -8);
+  ctx.bezierCurveTo(32, 10, 2, 28, 2, 28);
+  ctx.bezierCurveTo(2, 28, -28, 10, -28, -8);
+  ctx.closePath();
+  ctx.fillStyle = "#f0d896";
+  ctx.fill();
+  ctx.restore();
+
+  // Crown in logo
+  ctx.save();
+  ctx.translate(logoX, logoY - 38);
+  ctx.beginPath();
+  ctx.moveTo(-14, 8);
+  ctx.lineTo(-10, -6);
+  ctx.lineTo(-3, 2);
+  ctx.lineTo(0, -10);
+  ctx.lineTo(3, 2);
+  ctx.lineTo(10, -6);
+  ctx.lineTo(14, 8);
+  ctx.closePath();
+  ctx.fillStyle = "#d4a843";
+  ctx.fill();
+  ctx.restore();
+
+  // Title (right of logo)
+  ctx.fillStyle = "white";
+  ctx.font = "bold 48px Poppins, sans-serif";
+  ctx.textAlign = "left";
+  ctx.fillText("Rishta Calculator", 200, 105);
+
+  ctx.fillStyle = "#f0d896";
+  ctx.font = "600 20px Poppins, sans-serif";
+  ctx.fillText("✦ Aunty Approved Algorithm ✦", 200, 140);
+
+  // Score circle
+  var score = lastResult.score || 0;
+  var cx = w / 2, cy = 290;
+  ctx.beginPath();
+  ctx.arc(cx, cy, 100, 0, Math.PI * 2);
+  ctx.fillStyle = "white";
+  ctx.fill();
+  ctx.lineWidth = 12;
+  ctx.strokeStyle = "#f0e6d2";
+  ctx.stroke();
+
+  // Score arc
+  var startAngle = -Math.PI * 0.8;
+  var endAngle = startAngle + (score / 100) * Math.PI * 1.6;
+  var arcGrad = ctx.createLinearGradient(cx - 100, cy, cx + 100, cy);
+  arcGrad.addColorStop(0, "#b91c1c");
+  arcGrad.addColorStop(0.5, "#d4a843");
+  arcGrad.addColorStop(1, "#166534");
+  ctx.beginPath();
+  ctx.arc(cx, cy, 100, startAngle, endAngle);
+  ctx.lineWidth = 12;
+  ctx.strokeStyle = arcGrad;
+  ctx.lineCap = "round";
+  ctx.stroke();
+
+  // Score text
+  ctx.fillStyle = "#6b1e2e";
+  ctx.font = "bold 72px Poppins, sans-serif";
+  ctx.textAlign = "center";
+  ctx.textBaseline = "middle";
+  ctx.fillText(score + "%", cx, cy - 5);
+
+  // Label
+  var labelText = "";
+  if (score < 45) labelText = "RISHTA REJECTED";
+  else if (score < 65) labelText = "BORDERLINE CASE";
+  else if (score < 85) labelText = "RISHTA APPROVED";
+  else labelText = "GOLDEN RISHTA";
+
+  ctx.font = "bold 20px Poppins, sans-serif";
+  ctx.fillStyle = "#6b1e2e";
+  ctx.fillText(labelText, cx, cy + 55);
+
+  // Biodata card
+  var cardX = 80, cardY = 430, cardW = w - 160, cardH = 220;
+  ctx.fillStyle = "white";
+  ctx.shadowColor = "rgba(0,0,0,0.08)";
+  ctx.shadowBlur = 20;
+  roundRect(ctx, cardX, cardY, cardW, cardH, 16);
+  ctx.fill();
+  ctx.shadowBlur = 0;
+
+  // Gold border
+  ctx.strokeStyle = "#d4a843";
+  ctx.lineWidth = 3;
+  roundRect(ctx, cardX, cardY, cardW, cardH, 16);
+  ctx.stroke();
+
+  // Card header
+  ctx.fillStyle = "#6b1e2e";
+  roundRect(ctx, cx - 100, cardY - 14, 200, 28, 14);
+  ctx.fill();
+  ctx.fillStyle = "#f0d896";
+  ctx.font = "bold 13px Poppins, sans-serif";
+  ctx.fillText("✦ RISHTA BIODATA ✦", cx, cardY + 3);
+
+  // Card content
+  var fields = [
+    ["Naam", lastResult.name || ""],
+    ["Umar", (lastResult.age || "") + " saal"],
+    ["Profession", (lastResult.prof || "").replace("GovtJob", "Government Job")],
+    ["Shehar", lastResult.city || ""],
+    ["Status", score + "% Rishta Material"]
+  ];
+  ctx.textAlign = "left";
+  fields.forEach(function(f, i) {
+    var fy = cardY + 45 + i * 34;
+    ctx.fillStyle = "#6b6b6b";
+    ctx.font = "500 18px Poppins, sans-serif";
+    ctx.fillText(f[0], cardX + 24, fy);
+    ctx.fillStyle = "#6b1e2e";
+    ctx.font = "bold 18px Poppins, sans-serif";
+    ctx.textAlign = "right";
+    ctx.fillText(f[1], cardX + cardW - 24, fy);
+    ctx.textAlign = "left";
+    if (i < fields.length - 1) {
+      ctx.strokeStyle = "rgba(107,30,46,0.1)";
+      ctx.lineWidth = 1;
+      ctx.setLineDash([5, 5]);
+      ctx.beginPath();
+      ctx.moveTo(cardX + 24, fy + 10);
+      ctx.lineTo(cardX + cardW - 24, fy + 10);
+      ctx.stroke();
+      ctx.setLineDash([]);
+    }
+  });
+
+  // Roast text
+  var roastText = document.getElementById("roastMain").textContent || "";
+  ctx.fillStyle = "#3d2c1a";
+  ctx.font = "16px Poppins, sans-serif";
+  ctx.textAlign = "center";
+  wrapText(ctx, roastText, w / 2, 700, w - 180, 24);
+
+  // Footer
+  ctx.fillStyle = "#b3a486";
+  ctx.font = "14px Poppins, sans-serif";
+  ctx.fillText("Rishta Calculator — Pakistan's #1 Time Pass App", w / 2, h - 60);
+
+  // Gold decorative elements
+  ctx.fillStyle = "rgba(212,168,67,0.1)";
+  ctx.beginPath();
+  ctx.arc(80, h - 100, 60, 0, Math.PI * 2);
+  ctx.fill();
+
+  // Download
+  var link = document.createElement("a");
+  link.download = "rishta-score-" + score + ".png";
+  link.href = canvas.toDataURL("image/png");
+  link.click();
+}
+
+function roundRect(ctx, x, y, w, h, r) {
+  ctx.beginPath();
+  ctx.moveTo(x + r, y);
+  ctx.lineTo(x + w - r, y);
+  ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+  ctx.lineTo(x + w, y + h - r);
+  ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+  ctx.lineTo(x + r, y + h);
+  ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+  ctx.lineTo(x, y + r);
+  ctx.quadraticCurveTo(x, y, x + r, y);
+  ctx.closePath();
+}
+
+function wrapText(ctx, text, x, y, maxWidth, lineHeight) {
+  var words = text.split(" ");
+  var line = "";
+  var lines = [];
+  for (var i = 0; i < words.length; i++) {
+    var testLine = line + words[i] + " ";
+    var metrics = ctx.measureText(testLine);
+    if (metrics.width > maxWidth && i > 0) {
+      lines.push(line);
+      line = words[i] + " ";
+    } else {
+      line = testLine;
+    }
+  }
+  lines.push(line);
+  var totalHeight = lines.length * lineHeight;
+  var startY = y - totalHeight / 2 + lineHeight / 2;
+  lines.forEach(function(l, idx) {
+    ctx.fillText(l.trim(), x, startY + idx * lineHeight);
+  });
+}
+
+updateSoundIcon();
+
+document.addEventListener("keydown", function(e) {
+  if (e.key === "Enter" && document.getElementById("form-section").style.display !== "none" && currentPage === "calculate") {
+    calculateRishta();
+  }
+});
+</script>
+</body>
+</html>
